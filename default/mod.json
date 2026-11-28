@@ -6,11 +6,10 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "{{ id }}",
-	"name": "{{ name }}",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
+	"id": "yourname.long-word-merchant",
+"name": "The Long Word Merchant",
+"developer": "YourName",
+"description": "The title says it all okay?",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	}
